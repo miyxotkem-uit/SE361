@@ -71,7 +71,7 @@ flowchart LR
 
 The client only talks to the gateway. Identity and Payment keep their data in PostgreSQL; Course, Exam, Notification and Comment use Firestore; Redis holds cache and saga state. Every service owns its data; cross-service work goes through events, or gRPC when Exam needs an answer right away. Shared plumbing (CQRS interfaces, MediatR behaviours, JWT, telemetry, message contracts) lives in `BuildingBlocks/`. A full write-up is in [`architecture_analysis.md`](architecture_analysis.md).
 
-<details>
+<details open>
 <summary><b>Tech stack</b></summary>
 <br />
 
@@ -89,7 +89,7 @@ The client only talks to the gateway. Identity and Payment keep their data in Po
 
 </details>
 
-<details>
+<details open>
 <summary><b>Project structure</b></summary>
 <br />
 
@@ -137,7 +137,7 @@ docker compose up -d --build
 
 **3 · Open the client** — set `BaseUrl` in `Services/ApiService.cs` to `http://localhost:7000/api` and run `e-learning app.sln`.
 
-<details>
+<details open>
 <summary><b>Running services outside Docker</b></summary>
 <br />
 
