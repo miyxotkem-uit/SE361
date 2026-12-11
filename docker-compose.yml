@@ -56,6 +56,7 @@ services:
       - ASPNETCORE_ENVIRONMENT=Development
       - MessageBroker:Host=rabbitmq://messagebroker
       - ConnectionStrings:DefaultConnection=${IDENTITY_DB_CONNECTION}
+      - Firebase:ApiKey=${FIREBASE_API_KEY}
       - Jwt:Key=${JWT_KEY}
       - Jwt:Issuer=${JWT_ISSUER}
       - Jwt:Audience=${JWT_AUDIENCE}
@@ -275,8 +276,11 @@ services:
       - Jwt:Key=${JWT_KEY}
       - Jwt:Issuer=${JWT_ISSUER}
       - Jwt:Audience=${JWT_AUDIENCE}
+      - VnPay:TmnCode=${VNPAY_TMN_CODE}
       - VnPay:HashSecret=${VNPAY_HASH_SECRET}
+      - MoMo:AccessKey=${MOMO_ACCESS_KEY}
       - MoMo:SecretKey=${MOMO_SECRET_KEY}
+      - PayPal:ClientId=${PAYPAL_CLIENT_ID}
       - PayPal:SecretKey=${PAYPAL_SECRET_KEY}
       - OTEL_EXPORTER_OTLP_ENDPOINT=http://otel-collector:4317
       - OTEL_TRACE_SAMPLING_RATIO=1.0

@@ -9,7 +9,7 @@ namespace Identity.API.Features.Auth
     {
         public static string GenerateJwtToken(string uid, string email, string role, IConfiguration config)
         {
-            var keyStr = config["Jwt:Key"] ?? "Edu_Smart_Secret_Key_At_Least_32_Bytes_Long";
+            var keyStr = config["Jwt:Key"] ?? throw new InvalidOperationException("Jwt:Key is not configured (set env Jwt__Key / JWT_KEY or user-secrets).");
             var securityKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(keyStr));
             var credentials = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256);
 

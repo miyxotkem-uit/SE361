@@ -275,7 +275,7 @@ namespace e_learning_app
 
         //GOOGLEEEEEEEEEEEEE
         private const string GoogleClientId = "105514257729-ienl99san19bis48vav5lppchd7fuf1j.apps.googleusercontent.com";
-        private const string GoogleClientSecret = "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";
+        private static readonly string GoogleClientSecret = Environment.GetEnvironmentVariable("SMARTEDU_GOOGLE_CLIENT_SECRET") ?? "";
 
         public static async Task<MockUser> LoginWithGoogleAsync()
         {

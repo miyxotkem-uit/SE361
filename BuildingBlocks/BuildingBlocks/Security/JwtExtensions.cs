@@ -10,7 +10,7 @@ namespace BuildingBlocks.Security
     {
         public static IServiceCollection AddJwtAuthentication(this IServiceCollection services, IConfiguration configuration)
         {
-            var jwtKey = configuration["Jwt:Key"] ?? "Edu_Smart_Secret_Key_At_Least_32_Bytes_Long";
+            var jwtKey = configuration["Jwt:Key"] ?? throw new InvalidOperationException("Jwt:Key is not configured (set env Jwt__Key / JWT_KEY or user-secrets).");
 
             services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
                 .AddJwtBearer(options =>

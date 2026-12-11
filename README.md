@@ -151,9 +151,14 @@ cd SE361
 ```
 
 ### 2. Configure
-- Put the Firestore service-account key under `firebase/`.
-- Set `ConnectionStrings:DefaultConnection` for `Services/Identity/Identity.API` and `Services/Payment/Payment.API` (prefer `dotnet user-secrets` or environment variables over committing it).
-- Set payment gateway keys in `Services/Payment/Payment.API/appsettings.json`.
+No secrets are committed. Copy the template and fill it in (`.env` is git-ignored):
+```bash
+cp .env.example .env
+```
+- `docker-compose.yml` passes these values to the services (`JWT_KEY`, `IDENTITY_DB_CONNECTION`, `PAYMENT_DB_CONNECTION`, `FIREBASE_*`, `VNPAY_*`, `MOMO_*`, `PAYPAL_*`).
+- Running a service outside Docker: use `dotnet user-secrets` or environment variables (e.g. `Jwt__Key`, `ConnectionStrings__DefaultConnection`). `appsettings.Development.json` only ships a dev-only JWT key.
+- Put Firestore service-account keys under `firebase/` (git-ignored).
+- Google sign-in in the WPF client reads `SMARTEDU_GOOGLE_CLIENT_SECRET` from the environment.
 - Apply migrations:
   ```bash
   dotnet ef database update --project Services/Identity/Identity.API
