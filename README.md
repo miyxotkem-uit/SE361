@@ -29,7 +29,7 @@
 - [🧪 Testing](#-testing)
 - [📄 Documentation](#-documentation)
 - [⚠️ Known Limitations](#️-known-limitations)
-- [👨‍💻 Team](#-team)
+- [👥 Team](#-team)
 - [🙏 Acknowledgements](#-acknowledgements)
 - [📜 License](#-license)
 
@@ -213,7 +213,7 @@ dotnet test
 
 ---
 
-## 👨‍💻 Team
+## 👥 Team
 
 <table>
   <tr>
