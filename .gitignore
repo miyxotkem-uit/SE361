@@ -6,3 +6,6 @@ firebase/*.json
 k8s/secrets.local.yaml
 WebAPI_E_learning/firebase/firebase_json.json
 firebase/d41d8cd9.env
+.idea/
+node_modules/
+*.user
