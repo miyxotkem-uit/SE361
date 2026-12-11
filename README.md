@@ -17,9 +17,9 @@
 
 SmartEdu Microservices is the cloud-native rebuild of the [SE104 SmartEdu](https://github.com/miyxotkem/SE104) monolith. Courses, lessons, assignments, exams and notifications are split into **7 independently deployable .NET 9 services** behind a **YARP gateway**, with a new commerce layer: **VNPay · MoMo · PayPal** payments and a saga-driven paid enrollment. The WPF desktop app stays as the client.
 
-| Course | Team | Timeline | Status |
-| :-- | :-- | :-- | :-- |
-| SE361 · UIT, VNU-HCM | 4 members | May – Jul 2026 | Completed |
+| Course | Lecturer | Team | Timeline | Status |
+| :-- | :-- | :-- | :-- | :-- |
+| SE361 · Microservices-based Software Development (Phát triển phần mềm theo kiến trúc Microservices) · UIT, VNU-HCM | Dr. Nguyễn Duy Khánh | 4 members | May – Jul 2026 | Completed |
 
 ## Highlights
 
